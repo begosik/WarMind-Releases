@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "launcher-1.0.29",
+    "body": "WarMind Launcher 1.0.29 добавляет диагностику сетевых матчей и вылетов Red Alert 3.\n\n- Лаунчер записывает на компьютере каждого игрока состояние объектов, оружия и генератора случайных чисел по тикам. Для сравнения запустите один матч через 1.0.29 на обоих ПК, затем откройте «Диагностика» и выберите папки этого матча от хоста и гостя. Отчёт показывает первое наблюдаемое различие и доступные контрольные суммы из реплея.\n- В папке `MatchDiagnostics/Raw` остаются пять последних сырых записей. В `MatchDiagnostics/Incidents` отдельно хранятся пять подтверждённых рассинхронов или вылетов. Оба лимита можно изменить в меню «Диагностика → Лимиты записей». Отдельный матч можно разобрать и по одной записи.\n- При необработанном исключении встроенный WoDCrashRecorder сохраняет доступный дамп и сведения об исключении. Лаунчер также проверяет журнал Windows для этого процесса. Неопределённое завершение сохраняется для ручного разбора.\n\nДля первой установки распакуйте `WarMind-Launcher-win64.zip` целиком. Уже установленный лаунчер предложит обновление через `WoDLauncher.zip`.\n\n[Исходники 1.0.29](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/2d0242d02d329ea036649449cd9c0b2fffc6ab07)",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "id": 819059919,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 31924976,
+        "digest": "sha256:4fa0f6fc3604d7b2c0dc1a049d7340c2143fde36c718da7f6d06d1cae788ebf2",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.29/WarMind-Launcher-win64.zip"
+      },
+      {
+        "id": 819060289,
+        "name": "WoDLauncher.zip",
+        "size": 3791910,
+        "digest": "sha256:8168272c2343e84198c88143b40e10d67b3a338b541929fb460d412d116f8fc1",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.29/WoDLauncher.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "warmind-0.0b3",
     "body": "https://drive.google.com/file/d/1zd5AmmMSssg7g8SyTDyAaZruw8nK0gHX/view?usp=drivesdk\n\n[0.0b3]\n\n## Кампания и операции\n\n- Добавлены девять глав кампании США и четыре операции из Division.\n- Добавлены отдельные списки одиночных и совместных миссий. Совместные карты передаются и загружаются из каталога Missions.\n\n## Сражение и щит Юрико\n\n- Исправлена передача настроек «Экстра» и сохранение настроек лобби в новых реплеях. Сетевой автовыбор выполняется при подготовке к старту после готовности игроков.\n- Щит отражает снаряды после гибели стрелка. Ненаводящиеся снаряды возвращаются в точку запуска, самонаводящиеся используют последнюю известную позицию стрелка.\n- Волны Железного Ронина и Дельфина отражаются на оставшуюся дистанцию. Сокращено количество повторных чтений списка щитов.\n\nВыберите канал «Тестовая» в WarMind Launcher.\n\n[Исходники сборки](https://github.com/AlekseyYurchenkov/Warmind-Source-Code/commit/2459414a606291165e50fdfe038ae5575730aa32) · [Кампания и операции](https://github.com/AlekseyYurchenkov/Warmind-Source-Code/pull/26) · [Щит Юрико](https://github.com/AlekseyYurchenkov/Warmind-Source-Code/pull/27)\n",
     "draft": false,
