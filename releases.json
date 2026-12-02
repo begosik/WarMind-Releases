@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "launcher-1.0.30",
+    "body": "## WarMind Launcher 1.0.30\n\n- Лаунчер сверяет актуальность версии перед загрузкой. Уже установленные версии запускаются офлайн.\n- ZIP мода и два файла расширения загружаются параллельно. При временном обрыве лаунчер продолжает загрузку с принятого смещения, если сервер поддерживает Range.\n- Сетевые ошибки записываются в `logs/network.log` с ротацией. Обновлена ссылка Discord.\n\nДля установленного лаунчера доступно автообновление. Для чистой установки распакуйте целиком `WarMind-Launcher-win64.zip`.",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "id": 823608886,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 31977518,
+        "digest": "sha256:729bdf8dadff58abb075c2ec90d4b06e432948906d54545ad70c248c7dbed135",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.30/WarMind-Launcher-win64.zip"
+      },
+      {
+        "id": 823609195,
+        "name": "WoDLauncher.zip",
+        "size": 3843455,
+        "digest": "sha256:f6cc873b77f5b0cd9539e4a0344b117bcfa019ca2697b3fb83159b67606de6a2",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.30/WoDLauncher.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "launcher-1.0.29",
     "body": "WarMind Launcher 1.0.29 добавляет диагностику сетевых матчей и вылетов Red Alert 3.\n\n- Лаунчер записывает на компьютере каждого игрока состояние объектов, оружия и генератора случайных чисел по тикам. Для сравнения запустите один матч через 1.0.29 на обоих ПК, затем откройте «Диагностика» и выберите папки этого матча от хоста и гостя. Отчёт показывает первое наблюдаемое различие и доступные контрольные суммы из реплея.\n- В папке `MatchDiagnostics/Raw` остаются пять последних сырых записей. В `MatchDiagnostics/Incidents` отдельно хранятся пять подтверждённых рассинхронов или вылетов. Оба лимита можно изменить в меню «Диагностика → Лимиты записей». Отдельный матч можно разобрать и по одной записи.\n- При необработанном исключении встроенный WoDCrashRecorder сохраняет доступный дамп и сведения об исключении. Лаунчер также проверяет журнал Windows для этого процесса. Неопределённое завершение сохраняется для ручного разбора.\n\nДля первой установки распакуйте `WarMind-Launcher-win64.zip` целиком. Уже установленный лаунчер предложит обновление через `WoDLauncher.zip`.\n\n[Исходники 1.0.29](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/2d0242d02d329ea036649449cd9c0b2fffc6ab07)",
     "draft": false,
