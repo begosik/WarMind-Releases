@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "warmind-0.0b6",
+    "body": "## WarMind 0.0b6\n\n- Исправлен рассинхрон при выстреле из ствола, прикреплённого к другой модели. Расчёт использует поворот турели из симуляции.\n- Автовыбор учитывает разрешения хоста и личные исключения. Воспроизведение повторов использует сохранённые настройки и результат выбора.\n- Обновлены оформление фракций, протоколы и эмблемы в статистике. Включены последние правки исходников, в том числе оформление воздушного десанта США.\n- Музыка Division подключается вторым банком Pathfinder из архива мода. Для остальных событий игра использует штатный банк.\n- Обновлены поведение оружейного слота 0, проверка проходимости на воде и колёса CSAParadropVehicle.\n\nВерсия доступна в тестовом канале лаунчера. В комплект входят английская и русская локализации.\n\n[Скачать общий ZIP WarMind 0.0b6](https://drive.google.com/file/d/1U9IpJkmZY1RyvYF7UySQMvbqwy4dAf2b/view?usp=sharing)",
+    "draft": false,
+    "prerelease": true,
+    "assets": [
+      {
+        "id": 823666175,
+        "name": "WarMindExtension.dll",
+        "size": 1327104,
+        "digest": "sha256:2068bb3a79247175e35403b7b58626b14a391cc7465646f28603d03ccb0f52e6",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b6/WarMindExtension.dll"
+      },
+      {
+        "id": 823662635,
+        "name": "WarMind_0.0b6_Lobby.big",
+        "size": 394782395,
+        "digest": "sha256:8a075a35d64d6dff8e075d4a3858e39f19e996299184a3076d8b86c1c5e9c3a5",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b6/WarMind_0.0b6_Lobby.big"
+      }
+    ]
+  },
+  {
     "tag_name": "launcher-1.0.30",
     "body": "## WarMind Launcher 1.0.30\n\n- Лаунчер сверяет актуальность версии перед загрузкой. Уже установленные версии запускаются офлайн.\n- ZIP мода и два файла расширения загружаются параллельно. При временном обрыве лаунчер продолжает загрузку с принятого смещения, если сервер поддерживает Range.\n- Сетевые ошибки записываются в `logs/network.log` с ротацией. Обновлена ссылка Discord.\n\nДля установленного лаунчера доступно автообновление. Для чистой установки распакуйте целиком `WarMind-Launcher-win64.zip`.",
     "draft": false,
