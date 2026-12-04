@@ -1,5 +1,29 @@
 [
   {
+    "tag_name": "launcher-1.0.32",
+    "body": "## WarMind Launcher 1.0.32\n\nПри повторном запуске на локальном диске NTFS лаунчер использует сохранённые контрольные суммы неизменённых файлов игры и мода. На проверенной установке это избавило от повторного чтения 1,38 ГБ. Для новых и изменённых файлов лаунчер вычисляет SHA-256 в фоновом потоке с низким приоритетом. На дисках, где изменения нельзя надёжно отследить, он выполняет полную проверку.\n\nЗапись кадров сетевого матча, реплеев и вылетов продолжает работать. Исходные данные для сравнения рассинхронов сохраняются в отчётах.\n\nУстановленный лаунчер предложит обновиться. Для чистой установки распакуйте `WarMind-Launcher-win64.zip` целиком. [Исходники 1.0.32](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/fb1d7237efa239dfc11a9a0fd932e717c4ea9a09)",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "id": 832504340,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 31987181,
+        "digest": "sha256:614d0e77184fd3efb83f7a48dfe360b41fe41f6888d3d85c39bfbd0a7c0a5119",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.32/WarMind-Launcher-win64.zip"
+      },
+      {
+        "id": 832511240,
+        "name": "WoDLauncher.zip",
+        "size": 3853331,
+        "digest": "sha256:1ab997ed8c2de1404e6f4dfe9d1515d40db83a990e380ddab79e09b1197f8032",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.32/WoDLauncher.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "launcher-1.0.31",
     "body": "## WarMind Launcher 1.0.31\n\nНайти запись конкретного матча стало проще. Имя папки в `MatchDiagnostics` содержит местные дату и время начала матча, название карты и имена игроков, когда эти сведения доступны. Если игрок сохранил реплей под своим именем, оно также появляется в названии папки.\n\nЛаунчер кладёт реплей рядом с логами матча. Папки подтверждённых рассинхронов и вылетов получают пометку `Desync` или `Crash`. По умолчанию сохраняются пять обычных записей в `Raw` и пять подтверждённых инцидентов в `Incidents`. Ранее сохранённые отчёты открываются через «Диагностику».\n\nДля установленного лаунчера доступно автообновление. Для чистой установки распакуйте `WarMind-Launcher-win64.zip` целиком.\n\nПроверены чистая установка, обновление с 1.0.30 и побайтовое сохранение реплея. [Исходники 1.0.31](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/f64b2234f9c3b273cd0a61dfb14c16949f97b7fe)",
     "draft": false,
