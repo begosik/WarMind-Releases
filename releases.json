@@ -2,6 +2,29 @@
   {
     "assets": [
       {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.37/WarMind-Launcher-win64.zip",
+        "digest": "sha256:3c3809eef9a0bb93f006f6a923763996b73f770a1750a780897d2e74f447aafb",
+        "id": 917850125,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 31997291,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.37/WoDLauncher.zip",
+        "digest": "sha256:519147e130af41280ed68378fe4c308642ab6dbae9f4ec5c1bc4fc67b8ddfa22",
+        "id": 917850128,
+        "name": "WoDLauncher.zip",
+        "size": 3873375,
+        "state": "uploaded"
+      }
+    ],
+    "body": "## Поиск игры и подготовка к запуску\n\n- Если лаунчер не нашёл Red Alert 3 1.12, он предлагает выбрать файл игры. После отмены доступна кнопка «Найти игру». Выбранный путь сохраняется. Папку по-прежнему можно указать в настройках.\n- Если в реестре отсутствует локальный идентификатор установки или его значение пустое либо повреждено, лаунчер создаёт его при запуске игры. Существующие непустые строки сохраняются. Windows может запросить права администратора.\n- Перед запуском проверяется рабочая копия движка с поддержкой 4 ГБ. Уже пропатченный движок запускается напрямую. Оригиналы в каталоге игры остаются без изменений.\n\nДля обновления примите предложение лаунчера. Для первой установки распакуйте целиком **WarMind-Launcher-win64.zip**. Архив **WoDLauncher.zip** предназначен для автообновления.\n\n[Исходный код 1.0.37](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/6b50c8d32adc9a26fa00c7f607eb8d5f148ada77)\r\n",
+    "draft": false,
+    "tag_name": "launcher-1.0.37"
+  },
+  {
+    "assets": [
+      {
         "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.36/WarMind-Launcher-win64.zip",
         "digest": "sha256:29bfd7501535a53e286898eebcde886adc9b7f7657b7f73d7921d86753154c38",
         "id": 917628519,
