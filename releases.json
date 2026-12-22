@@ -2,6 +2,29 @@
   {
     "assets": [
       {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.38/WarMind-Launcher-win64.zip",
+        "digest": "sha256:0990861d4e2343214c7b41b0c33a9c342fefdfd46aab1f5bf0618991991bd0e7",
+        "id": 921720695,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 32005264,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.38/WoDLauncher.zip",
+        "digest": "sha256:bbb180600d44e878cfab3d39c408b3abfe18d5277a41d382223bbf00d2245ed5",
+        "id": 921720694,
+        "name": "WoDLauncher.zip",
+        "size": 3881526,
+        "state": "uploaded"
+      }
+    ],
+    "body": "## Автоудаление старых версий WarMind\n\n- Добавлен учёт версий, установленных лаунчером (`Documents\\WarMind\\.warmind-installed.json`, размеры и SHA-256 файлов). Обновление и докачка файлов поверх незарегистрированной сборки не присваивают её лаунчеру.\n- Во вкладке «Настройки» → «Версии» добавлен переключатель **«Автоудаление старых версий» / «Auto-delete older versions»** (включён по умолчанию).\n- После подтверждённой установки новой версии лаунчер автоматически удаляет более старые версии того же канала (`public` / `test`), которые зарегистрированы в `.warmind-installed.json` и совпадают по составу файлов, размерам и SHA-256. Особые/ручные сборки, изменённые файлы и версии из другого канала не удаляются.\n- Ручная кнопка «Очистить старые версии» использует тот же манифест. При ошибке удаления старых файлов (например, файл занят игрой или read-only) новая версия остаётся установленной, а лаунчер показывает предупреждение со списком неудалённых версий.\n\nДля обновления примите предложение лаунчера. Для первой установки распакуйте целиком **WarMind-Launcher-win64.zip**. Архив **WoDLauncher.zip** предназначен для автообновления.\n\n[Исходный код 1.0.38](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/244dd8fbe896e94c08a3cc3da2661f8a3d99b30e) · [Issue #98](https://github.com/AlekseyYurchenkov/Warmind-Source-Code/issues/98)",
+    "draft": false,
+    "tag_name": "launcher-1.0.38"
+  },
+  {
+    "assets": [
+      {
         "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.37/WarMind-Launcher-win64.zip",
         "digest": "sha256:3c3809eef9a0bb93f006f6a923763996b73f770a1750a780897d2e74f447aafb",
         "id": 917850125,
