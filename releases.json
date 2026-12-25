@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.40",
+    "body": "## Расширенная фильтрация ложных вылетов при закрытии игры (GameSpy)\n\n- Расширено распознавание штатной гонки завершения GameSpy в `ntdll!RtlpWakeByAddress`:\n  - снято жёсткое ограничение на младший адрес стекового узла (`0xFE00`), благодаря чему теперь отсеиваются вылеты с глубоким стеком рабочего потока (например `0x1A34EC08`);\n  - добавлены пути обхода и развязки списка ожидания (`EDI+0x0C`/`+0`/`+8`/`+16` и запись при захваченной корзине `ESI == EBX | 2`), возникающие на Windows 10/11 при принудительной остановке потока GameSpy через `TerminateThread`.\n- Подтверждённые ложные вылеты GameSpy при закрытии игры больше не создают отдельный отчёт о вылете и отфильтровываются из локальной оффлайн-очереди отправки после обновления лаунчера.\n- Реальные вылеты во время матча, а также повреждённые/неполные дампы по-прежнему полностью сохраняются.\n\nДля обновления примите предложение лаунчера. Для первой установки распакуйте целиком **WarMind-Launcher-win64.zip**. Архив **WoDLauncher.zip** предназначен для автообновления.\n\n[Исходный код 1.0.40](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/82c701940d2cc41092275c94e4ea90e18f5063d0)\n",
+    "draft": false,
+    "assets": [
+      {
+        "id": 942665781,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 30935138,
+        "digest": "sha256:4f2db51e56f79718c65a1fba402f156b20b181e7ead63da5eeb025556aad6b32",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.40/WarMind-Launcher-win64.zip"
+      },
+      {
+        "id": 942665780,
+        "name": "WoDLauncher.zip",
+        "size": 3884445,
+        "digest": "sha256:8162b2a4796b5b4246dee898c05a01f91b6088a40af4060cf60670e543c92b0d",
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.40/WoDLauncher.zip"
+      }
+    ]
+  },
+  {
     "assets": [
       {
         "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.39/WarMind-Launcher-win64.zip",
