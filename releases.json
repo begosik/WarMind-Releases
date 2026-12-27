@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.48",
+    "body": "Исправлено белое мерцание кнопок при переходах между вкладками и выборе версии мода. Лаунчер сохраняет положение прокрутки при возвращении на вкладку.\n\nПерезапустите лаунчер и примите обновление. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\n\n[Коммит bccd69c](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/bccd69cba29ceb3bfe0ce12f12d841418684de8b)\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.48/WarMind-Launcher-win64.zip",
+        "digest": "sha256:d42a1a69b036ea9d60ebe1ed66d409c1b3e18134d9b1726f5c860ee9bb8f718d",
+        "id": 954312387,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 36149808,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.48/WoDLauncher.zip",
+        "digest": "sha256:afe440a57d14afa5fa1dab3c9e33539b67089474f5027dacbd4e3f65cb57e8f6",
+        "id": 954312385,
+        "name": "WoDLauncher.zip",
+        "size": 9099066,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "launcher-1.0.46",
     "body": "- В разделе «Версии» пункт «Последняя доступная» выбирает опубликованный выпуск выбранного канала. Даже если на компьютере есть локальная сборка 0.0c8, можно скачать и запустить официальную 0.0c7. Локальную сборку по-прежнему можно выбрать вручную.\n- Лаунчер распознаёт версии со встроенным лобби, в том числе после ручной распаковки архива. Исправлена ошибочная пометка «Не все файлы» у 0.0c7. Сохранена поддержка старых версий с отдельным BIG лобби.\n\nДля обновления перезапустите лаунчер. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip`.\n\n[Коммит c774dcf](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/c774dcf24599da44d6102ce5c1c8eda9a31457e6)\n",
     "draft": false,
