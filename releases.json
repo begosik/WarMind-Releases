@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.49",
+    "body": "В **Настройках → Режим экрана** теперь можно выбрать **Полный экран**, **В окне** или **Без рамки**.\n\n- По умолчанию игра открывается на весь экран с разрешением из настроек Red Alert 3.\n- Для полного экрана и окна можно включить **Своё разрешение** и ввести ширину и высоту.\n- Без рамки игра занимает весь основной экран. При возврате в другой режим лаунчер вспомнит введённые размеры.\n\nПерезапустите лаунчер и примите обновление. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\n\n[Коммит d5850f2](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/d5850f2ee76f4f03c4da363ba4ce60ce8528a10a)\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.49/WarMind-Launcher-win64.zip",
+        "digest": "sha256:a31df234f338c7eb331f5a2f4ba64ef074d7609959455cbd4bbac7e1221c21ea",
+        "id": 960374122,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 36162633,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.49/WoDLauncher.zip",
+        "digest": "sha256:6bbc7eeae3fa364c9c123eeeb9457196d779bc7f723c855df8fd1eb38d1f700f",
+        "id": 960374129,
+        "name": "WoDLauncher.zip",
+        "size": 9110932,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "launcher-1.0.48",
     "body": "Исправлено белое мерцание кнопок при переходах между вкладками и выборе версии мода. Лаунчер сохраняет положение прокрутки при возвращении на вкладку.\n\nПерезапустите лаунчер и примите обновление. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\n\n[Коммит bccd69c](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/bccd69cba29ceb3bfe0ce12f12d841418684de8b)\n",
     "draft": false,
