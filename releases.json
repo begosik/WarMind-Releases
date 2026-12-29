@@ -1,5 +1,347 @@
 [
   {
+    "tag_name": "warmind-0.0c9",
+    "body": "https://drive.google.com/file/d/1tTavZoeUoPZgY-VTKp_knAXiifBLdAtz/view?usp=drivesdk",
+    "draft": false,
+    "assets": []
+  },
+  {
+    "tag_name": "warmind-0.0c8",
+    "body": "https://drive.google.com/file/d/1tTavZoeUoPZgY-VTKp_knAXiifBLdAtz/view?usp=drivesdk",
+    "draft": false,
+    "assets": []
+  },
+  {
+    "tag_name": "warmind-0.0c6",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c6/WarMindExtension.dll",
+        "digest": "sha256:0a40a9a4c371a182b87a58603cbc6ef7f223aea2c82b2fbe040c29c67e032527",
+        "id": 936880962,
+        "name": "WarMindExtension.dll",
+        "size": 2366976,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c6/WarMind_0.0c6_Lobby.big",
+        "digest": "sha256:7fc96d66c05c82e9b9cf287d33524175b28d74e592e7fb4040e87054eba861af",
+        "id": 936880654,
+        "name": "WarMind_0.0c6_Lobby.big",
+        "size": 36779100,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0c5",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c5/WarMindExtension.dll",
+        "digest": "sha256:81582f2f9a29b07bd3fd82f72be1aa636de8297f3d13b58cca699130ff7ef4df",
+        "id": 930501280,
+        "name": "WarMindExtension.dll",
+        "size": 2320896,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c5/WarMind_0.0c5_Lobby.big",
+        "digest": "sha256:7fc96d66c05c82e9b9cf287d33524175b28d74e592e7fb4040e87054eba861af",
+        "id": 930500745,
+        "name": "WarMind_0.0c5_Lobby.big",
+        "size": 36779100,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0c4",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c4/WarMindExtension.dll",
+        "digest": "sha256:7aff4b38d51ba00a7eb8e2c4ed5d162e43e3f86f6560606ed41470d1c1198117",
+        "id": 918409492,
+        "name": "WarMindExtension.dll",
+        "size": 2295808,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c4/WarMind_0.0c4_Lobby.big",
+        "digest": "sha256:92420abe1b604bef97bde22d0c4f7650456a6027c2b73050ee6b9ede389586c8",
+        "id": 918409150,
+        "name": "WarMind_0.0c4_Lobby.big",
+        "size": 36778936,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0c3",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c3/WarMindExtension.dll",
+        "digest": "sha256:a3840b079286d77b915ab6ffa13a79bbbd01f3c3d5ec1a7b5be215d8355d8041",
+        "id": 911693263,
+        "name": "WarMindExtension.dll",
+        "size": 2238976,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c3/WarMind_0.0c3_Lobby.big",
+        "digest": "sha256:bf53c5cc610f4edd973208055d59d7e59f9f79ef506d0ca44ff77dc1aff9c3b8",
+        "id": 911693561,
+        "name": "WarMind_0.0c3_Lobby.big",
+        "size": 36704683,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0c2",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c2/WarMindExtension.dll",
+        "digest": "sha256:903d65c450bcf4e06e3991bb031187ceb98dae76ea9b238e52bf8de67e633de3",
+        "id": 896822543,
+        "name": "WarMindExtension.dll",
+        "size": 2100736,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c2/WarMind_0.0c2_Lobby.big",
+        "digest": "sha256:5c7a24343e110a05fa95c5cd0897e56a2ce9195bc789c2482516ed0c3e02e92b",
+        "id": 896820975,
+        "name": "WarMind_0.0c2_Lobby.big",
+        "size": 36696411,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0c1",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c1/WarMindExtension.dll",
+        "digest": "sha256:622824b637fd6457e67896e308c725e3017e3d2d0c59bcdcd2288844aa614949",
+        "id": 881261960,
+        "name": "WarMindExtension.dll",
+        "size": 1886208,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c1/WarMind_0.0c1_Lobby.big",
+        "digest": "sha256:5c7a24343e110a05fa95c5cd0897e56a2ce9195bc789c2482516ed0c3e02e92b",
+        "id": 881261586,
+        "name": "WarMind_0.0c1_Lobby.big",
+        "size": 36696411,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0c0",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing\r\n\r\n[0.0c0]\r\n# СССР\r\n-----------------------------------------\r\n# Альянс\r\n----------------------------------------------------------\r\n# Империя\r\n## Техника\r\n### Владыка Они\r\n\tБольше не наносит урон по площади в ближнем бою с протоколом \"Традиционные методы\". @ В редких случая позволял крайне эффективно бороться с большим скоплением врагов.\r\n\tИзменён тип урона с EXPLOSIVE на LOGICAL_FIRE в ближнем бою с протоколом \"Традиционные методы\". @ Теперь одинаково эффективно борется с разными видами врагов, без повышенной эффективности против тяжёлой техники и зданий.\r\n\tУменьшена скопрость перезарядки в ближнем бою с протоколом \"Традиционные методы\" с 4с до 2.88с. @ Компенсирует изменение типа урона. \r\n----------------------------------------------------------\r\n# США\r\n## Протоколы\r\n### Специальная доставка\r\n\tТеперь падающие могут получать урон.\r\n\tОт нанесённого урона зависит запас прочности появившегося танка.\r\n\tТеперь может быть применён на воду.\r\n### Отражающий щит\r\n\tУвеличено время перезарядки с 80 секунд до 100 секунд.\r\n\tДобавлен звук отражения урона.\r\n### Полевой ремонт\r\n\tИсправлен баг, из-за которого ремонтная точка не теряла прочность со временем.\r\n### Огнемётный протокол\r\n\tТеперь увеличивает радиус взрыва снаряда с 10 до 25 и позволяет выбивать из зданий.\r\n\r\n\r\n## Структуры\r\n### Генератор тумана\r\n\tУменьшена цена с 750 до 500.\r\n\tУвеличен радиус действия с 400 до 550.\r\n\tТеперь невидим в тумане войны.\r\n\tУменьшен эффект снижения дальности разведки с 33% до 66%.\r\n\tУсилен эффект снижения дальности атаки у объектов под контроллем ИИ с 90% до 85%.\r\n### Станция \"Судья\"\r\n\tДобавлен звук отражения урона от щита.\r\n\r\n## Техника\r\n### Танк \"Шериф\"\r\n\tНовый танк США, доступный от операционного центра и Робо-центра.\r\n\tЗаряжает до 5 снарядов, которые может потом быстро отстрелять. Выстреливает каждый новый доступный снаряд.\r\n\tСпособностью пока не обладает.\r\n\tПока не требует Робо-центр для функционирования.\r\n### Инферно\r\n\tУвеличена дальность атаки в мобильном режиме с 175 до 375.\r\n\tТеперь стреляет с разросом радиусом 10 метров по пехоте и технике.\r\n\tУвеличен урон в мобильном режиме с 225 до 240.\r\n\tУменьшен запас прочности с 800 до 600.\r\n\tЗаменена броня с танковой на артиллерийскую.\r\n\tУменьшена скорость передвижения с 70 до 65.\r\n\tИсправлен баг, из-за которого танк не мог стрелять на максимальную дальность.\r\n----------------------------------------------------------------------------------\r\n# Общее\r\n\tДобавлена поддержка смены освещения в скриптах.\r\n\tДобавлены объекты для изменения скорости производства и строительства.",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c0/PatchesRus.txt",
+        "digest": "sha256:a919958c9419b1cb33c50e575e0468415b586378b42ae4016bcc52d8d84e2f96",
+        "id": 862552600,
+        "name": "PatchesRus.txt",
+        "size": 4167,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c0/WarMindExtension.dll",
+        "digest": "sha256:815916ad1b4450c8c82cd2a9deeb1e52b57eb301280b116db233f558073703f9",
+        "id": 862536717,
+        "name": "WarMindExtension.dll",
+        "size": 1656832,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0c0/WarMind_0.0c0_Lobby.big",
+        "digest": "sha256:f242c7d3b4282899644906157078c1df09e06ef256a92da989a6751545cd0ec9",
+        "id": 862536804,
+        "name": "WarMind_0.0c0_Lobby.big",
+        "size": 36547893,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0b9",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b9/WarMindExtension.dll",
+        "digest": "sha256:fbb433ddcc75434040b5434db89fddd382eac012716601470f9087eb566b6136",
+        "id": 846156071,
+        "name": "WarMindExtension.dll",
+        "size": 1527808,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b9/WarMind_0.0b9_Lobby.big",
+        "digest": "sha256:f242c7d3b4282899644906157078c1df09e06ef256a92da989a6751545cd0ec9",
+        "id": 846155677,
+        "name": "WarMind_0.0b9_Lobby.big",
+        "size": 36547893,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0b8",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b8/WarMindExtension.dll",
+        "digest": "sha256:66dd012fa8d0fc04aea0ab83bb0f73ba98a1cdc1c33ec49da7ea9fbea53277d8",
+        "id": 842036267,
+        "name": "WarMindExtension.dll",
+        "size": 1478656,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b8/WarMind_0.0b8_Lobby.big",
+        "digest": "sha256:f242c7d3b4282899644906157078c1df09e06ef256a92da989a6751545cd0ec9",
+        "id": 842035787,
+        "name": "WarMind_0.0b8_Lobby.big",
+        "size": 36547893,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0b7",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b7/WarMindExtension.dll",
+        "digest": "sha256:cf4c6d61d0f472fd073a28fa5ef5be8aa82479e5928157739b641595bb82ce33",
+        "id": 828848127,
+        "name": "WarMindExtension.dll",
+        "size": 1286144,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b7/WarMind_0.0b7_Lobby.big",
+        "digest": "sha256:82ac6661e11cc84b2fe43537a4cdee9d00ea51456b02320bf11aff6cfcef5173",
+        "id": 828847892,
+        "name": "WarMind_0.0b7_Lobby.big",
+        "size": 29727937,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0b5",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b5/WarMindExtension.dll",
+        "digest": "sha256:be027b2c66fc8bc86b36373cba8973eb942f5560554e48f203c79c90769178d0",
+        "id": 818201457,
+        "name": "WarMindExtension.dll",
+        "size": 1271808,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b5/WarMind_0.0b5_Lobby.big",
+        "digest": "sha256:fe27ea1e23ef46ca96445c3c8e43b7caa2f77537163efdf4c4fd093ed065fc3f",
+        "id": 818201568,
+        "name": "WarMind_0.0b5_Lobby.big",
+        "size": 29727841,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0b4",
+    "body": "https://drive.google.com/file/d/1BrnMvxYwnD-dGa_hTzN_Gu3YwFvjKCVl/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b4/WarMindExtension.dll",
+        "digest": "sha256:275a2330a6f73427dfde1abb75a2eae5a1ac8033c35b219139194123943b94b8",
+        "id": 813509765,
+        "name": "WarMindExtension.dll",
+        "size": 1155072,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b4/WarMind_0.0b4_Lobby.big",
+        "digest": "sha256:fe27ea1e23ef46ca96445c3c8e43b7caa2f77537163efdf4c4fd093ed065fc3f",
+        "id": 813509896,
+        "name": "WarMind_0.0b4_Lobby.big",
+        "size": 29727841,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0b0",
+    "body": "https://drive.google.com/file/d/16UmpLNyzavfAgCgjv9UtlHR5Gj32QH3S/view?usp=sharing\r\n[0.0b0]\r\n# США\r\n## Техника\r\n### \"Либератор\"\r\nУсилен для протоколов.",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b0/WarmindExtension.dll",
+        "digest": "sha256:df8a2c0ee0b4b62e0ce063123bf73c05db9902dec8bca4c7af8e48dfe16a0bc6",
+        "id": 788033623,
+        "name": "WarmindExtension.dll",
+        "size": 753664,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0b0/Warmind_0.0b0_Lobby.big",
+        "digest": "sha256:3f1eeedfd0d00a678bf2c9a79033b482024fff56ebd1067fb5ea2331ff8754be",
+        "id": 788033436,
+        "name": "Warmind_0.0b0_Lobby.big",
+        "size": 17029970,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
+    "tag_name": "warmind-0.0a9",
+    "body": "https://drive.google.com/file/d/16UmpLNyzavfAgCgjv9UtlHR5Gj32QH3S/view?usp=sharing",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0a9/WarmindExtension.dll",
+        "digest": "sha256:2d64d46a8cc188e378a3802b12ad9d076c15168faa15036b8bad06b82892fd21",
+        "id": 784244774,
+        "name": "WarmindExtension.dll",
+        "size": 681984,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/warmind-0.0a9/Warmind_0.0a9_Lobby.big",
+        "digest": "sha256:3f1eeedfd0d00a678bf2c9a79033b482024fff56ebd1067fb5ea2331ff8754be",
+        "id": 784244864,
+        "name": "Warmind_0.0a9_Lobby.big",
+        "size": 17029970,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "launcher-1.0.53",
     "body": "В **WarMind Launcher 1.0.53** обновлено оформление кнопок в стиле Red Alert 3.\n\n- На вкладке «Версии» отчётливее видны выбранная сборка, её состояние и доступные действия.\n- Обновлены кнопки настроек, языка, патчноута и диалоговых окон.\n- В патчноуте скрыты служебные данные архива мода.\n\nПерезапустите лаунчер и примите обновление. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\n\n[Коммит f260ad7](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/f260ad7c4c558f7b385fc0459c80f948a891d41f)\n",
     "draft": false,
