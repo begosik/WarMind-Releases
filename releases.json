@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.56",
+    "body": "**WarMind Launcher 1.0.56**\n\nПри выборе «Запустить с патчем лаунчера» для старой версии RA3FPS добавлено запасное ограничение частоты кадров. Оно срабатывает при превышении выбранной вручную частоты. Например, если при выборе 90 FPS игра выдавала 240, лаунчер дополнительно ограничит вывод кадров.\n\nРежимы 30 FPS и «Авто» работают по-прежнему. Установленный FPS-патч остаётся на диске без изменений.\n\nДля проверки после выхода из игры откройте `logs\\FPS_Extension.log`. В нём `target` показывает выбранный лимит, `present_fps` — сколько кадров в секунду игра успешно передала на вывод. Журнал создаётся при временной замене старого патча в ручном режиме.\n\nДля обновления перезапустите лаунчер и примите предложение об установке. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\n\n[Коммит 51e54cc](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/51e54ccc4d2a773dff626e32b592fc831e5fa2e6)\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.56/WarMind-Launcher-win64.zip",
+        "digest": "sha256:ace8e5b26f8f715866c036e2b1f7ced93eca1eb5c241aa3b7fd4baa291f56808",
+        "id": 968073704,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 33056730,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.56/WoDLauncher.zip",
+        "digest": "sha256:58f96fdce7e8cc17355722f66fe1738bad78f27e9319122f0266d7e589378037",
+        "id": 968073705,
+        "name": "WoDLauncher.zip",
+        "size": 5166876,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "warmind-0.0d0",
     "body": "https://drive.google.com/file/d/1tTavZoeUoPZgY-VTKp_knAXiifBLdAtz/view?usp=drivesdk\n\nWarMind-Full-ZIP: 506207829 sha256:7e7617b5601c4d7096a8bb5f3ce3b83bdb39f91c99ef61e9fcefb02eaea700fd",
     "draft": false,
