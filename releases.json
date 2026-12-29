@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.54",
+    "body": "**WarMind Launcher 1.0.54** исправляет пустой список версий при первом запуске и проблемах с доступом к GitHub API.\n\n- Если основной запрос не прошёл, лаунчер использует резервный каталог и ленту релизов. Перед скачиванием он повторно проверяет доступность выбранной сборки.\n- После ввода кода тестового канала лаунчер сразу повторит неудачную загрузку списка. При кратковременном обрыве связи уже полученные версии останутся на экране.\n- Вместо «Нет сигнала» лаунчер объяснит, что произошло.\n\nЕсли прежняя версия не видит обновление, скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком. В новом лаунчере откройте «Версии» → «Тестовая» и введите свой код.\n\n[Коммит eef32bb](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/eef32bb7783c2393e0782e10522c09ca20708cd4)\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.54/WarMind-Launcher-win64.zip",
+        "digest": "sha256:bc9261165c2dd50df2b895a32b85bef463a67fc4a3bca79779510dde74001e36",
+        "id": 965179760,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 31505379,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.54/WoDLauncher.zip",
+        "digest": "sha256:c52b3784670ccbf10dbae4c3a63409829ad31666b775883f66935a0dc0b8ea1d",
+        "id": 965179762,
+        "name": "WoDLauncher.zip",
+        "size": 4213649,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "warmind-0.0c9",
     "body": "https://drive.google.com/file/d/1tTavZoeUoPZgY-VTKp_knAXiifBLdAtz/view?usp=drivesdk",
     "draft": false,
