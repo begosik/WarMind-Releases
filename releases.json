@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.55",
+    "body": "**WarMind Launcher 1.0.55** получил новую эмблему WM.\n\nОбновлены логотип в главном окне и значки приложения в Windows. Новая эмблема появится и при автообновлении существующей установки.\n\nДля обновления перезапустите лаунчер и примите предложение об установке. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\n\n[Коммит c0516da](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/c0516da752e16fdac611e462496bba85c2e9180b)\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.55/WarMind-Launcher-win64.zip",
+        "digest": "sha256:94da616b52ca3cca860f4e857efa8b7fe302ddb06f3ab083d365641331a73cf8",
+        "id": 965393187,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 33050181,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.55/WoDLauncher.zip",
+        "digest": "sha256:2aa8538e6e74e9b5470116ae2c06a6f67052d157a3b80ed4ea7e498d66950375",
+        "id": 965393201,
+        "name": "WoDLauncher.zip",
+        "size": 5162372,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "launcher-1.0.54",
     "body": "**WarMind Launcher 1.0.54** исправляет пустой список версий при первом запуске и проблемах с доступом к GitHub API.\n\n- Если основной запрос не прошёл, лаунчер использует резервный каталог и ленту релизов. Перед скачиванием он повторно проверяет доступность выбранной сборки.\n- После ввода кода тестового канала лаунчер сразу повторит неудачную загрузку списка. При кратковременном обрыве связи уже полученные версии останутся на экране.\n- Вместо «Нет сигнала» лаунчер объяснит, что произошло.\n\nЕсли прежняя версия не видит обновление, скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком. В новом лаунчере откройте «Версии» → «Тестовая» и введите свой код.\n\n[Коммит eef32bb](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/eef32bb7783c2393e0782e10522c09ca20708cd4)\n",
     "draft": false,
