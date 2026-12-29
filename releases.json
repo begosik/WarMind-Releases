@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.53",
+    "body": "В **WarMind Launcher 1.0.53** обновлено оформление кнопок в стиле Red Alert 3.\n\n- На вкладке «Версии» отчётливее видны выбранная сборка, её состояние и доступные действия.\n- Обновлены кнопки настроек, языка, патчноута и диалоговых окон.\n- В патчноуте скрыты служебные данные архива мода.\n\nПерезапустите лаунчер и примите обновление. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\n\n[Коммит f260ad7](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/f260ad7c4c558f7b385fc0459c80f948a891d41f)\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.53/WarMind-Launcher-win64.zip",
+        "digest": "sha256:9d850f451c92a11f55d673fb25ab0fb11422473d31f0fe0bce633fe0a374bbc0",
+        "id": 964897833,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 31501486,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.53/WoDLauncher.zip",
+        "digest": "sha256:d06d6ef50039c8f2220c812ef01fd5bb265edd7c529da525615909069f32a998",
+        "id": 964897835,
+        "name": "WoDLauncher.zip",
+        "size": 4209756,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "launcher-1.0.52",
     "body": "**WarMind Launcher 1.0.52** исправляет отказ запуска с ранее установленными версиями RA3FPS. В частности, устранена ошибка `incompatible code at RVA (0x0022A640)` при запуске игры с патчем 1.0.45.\n\nЕсли лаунчер распознаёт более ранний патч, при каждом запуске в режиме выше 30 FPS или «Авто» появляется выбор. Он доступен даже при совпадении частоты кадров.\n\n- **Запустить с патчем лаунчера** — игра использует встроенный RA3FPS 1.0.47 с выбранной частотой. Старый патч заменяется только в памяти на время игры. Обновлять его вручную для этого не нужно.\n- **Обновить свой патч** — откроется [страница RA3FPS](https://github.com/begosik/RA3-60-FPS-Launcher/releases/latest). После установки обновления запустите игру заново.\n\nПри выборе **30 FPS** лаунчер по-прежнему запускает установленную игру без FPS_Extension и сохраняет поведение вашего патча. Если изменения в движке не удаётся безопасно распознать, доступно окно диагностики.\n\nДля обновления перезапустите лаунчер и примите обновление. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\n\n[Исходный код 1.0.52](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/5feb07eb39ae3c7a0573de3f3afbb2b0db590dea)\n",
     "draft": false,
