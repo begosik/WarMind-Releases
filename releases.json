@@ -1,5 +1,11 @@
 [
   {
+    "tag_name": "warmind-0.0d0",
+    "body": "https://drive.google.com/file/d/1tTavZoeUoPZgY-VTKp_knAXiifBLdAtz/view?usp=drivesdk\n\nWarMind-Full-ZIP: 506207829 sha256:7e7617b5601c4d7096a8bb5f3ce3b83bdb39f91c99ef61e9fcefb02eaea700fd",
+    "draft": false,
+    "assets": []
+  },
+  {
     "tag_name": "launcher-1.0.55",
     "body": "**WarMind Launcher 1.0.55** получил новую эмблему WM.\n\nОбновлены логотип в главном окне и значки приложения в Windows. Новая эмблема появится и при автообновлении существующей установки.\n\nДля обновления перезапустите лаунчер и примите предложение об установке. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\n\n[Коммит c0516da](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/c0516da752e16fdac611e462496bba85c2e9180b)\n",
     "draft": false,
