@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.57",
+    "body": "**WarMind Launcher 1.0.57**\r\n\r\nИсправлена отправка отчётов о рассинхронах в кооперативной кампании. Если на первом кадре игра ещё не определила сетевой режим, лаунчер повторно проверяет данные комнаты. Сигнал сетевого рассинхрона привязывается к миссии, когда ему однозначно соответствует один раунд.\r\n\r\nВ отчёт попадают доступные записи симуляции и оружия, даже если игра завершилась без обычного реплея. Для объединения отчётов двух игроков лаунчер сверяет начальное состояние матча. При нехватке данных записи остаются отдельными.\r\n\r\nДля проверки использованы два кооперативных матча между Digital и Retail 1.12. Четыре отчёта объединились в две пары, в каждой сохранились данные обоих игроков.\r\n\r\nДля следующих матчей обновите лаунчер у обоих участников. Этот выпуск меняет диагностику. Причина игрового рассинхрона ещё исследуется.\r\n\r\nДля обновления перезапустите лаунчер и примите предложение об установке. Для первой установки скачайте и распакуйте `WarMind-Launcher-win64.zip` целиком.\r\n\r\n[Изменения в исходниках](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/31c273a7c0b69a0cebda9a3a3135179bcd794d94)\r\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.57/WarMind-Launcher-win64.zip",
+        "digest": "sha256:e2b19ee87186d57b8426130e7704a1be63c5d97385d7b7dbe053ab8e520bed37",
+        "id": 973543555,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 33067455,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.57/WoDLauncher.zip",
+        "digest": "sha256:7f3516a47ac3e0a3f7b566bb01a3e4c0789342fb3f292233e0725968bcf25789",
+        "id": 973543554,
+        "name": "WoDLauncher.zip",
+        "size": 5173490,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "warmind-0.0d1",
     "body": "https://drive.google.com/file/d/1tTavZoeUoPZgY-VTKp_knAXiifBLdAtz/view?usp=drivesdk\n\nWarMind-Full-ZIP: 507323616 sha256:31cfab7945e1f104b574486d5643c88e3765b0262fa2dfa1da3dfdd778618965",
     "draft": false,
