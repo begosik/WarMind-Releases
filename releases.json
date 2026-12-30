@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.58",
+    "body": "**WarMind Launcher 1.0.58**\n\n- В WarMind Developer кнопка «Nova Prism» заменила «Компактный ZIP». Упаковка использует до шести потоков. Дополнительно устанавливать архиватор или повторно вводить ключ Developer не нужно.\n- Для модов, упакованных через Nova Prism, требуется лаунчер 1.0.58 или новее. Внутри WarMind.zip находится WarMind.nva. Лаунчер распаковывает его автоматически и проверяет все шесть файлов. «Быстрый ZIP» сохраняет совместимость с прежними версиями. Ранее выпущенные архивы по-прежнему поддерживаются.\n- Исправлено автоудаление после установки полного архива. При включённой настройке удаляются только более старые загрузки того же канала, зарегистрированные лаунчером и прошедшие проверку целостности. Штатный выбор языка больше не мешает очистке. Локальные экспорты, ручные установки и изменённые комплекты сохраняются.\n\nДля обновления перезапустите лаунчер и примите предложение об установке. При первой установке распакуйте весь архив `WarMind-Launcher-win64.zip`.\n\nВ поставку включена отдельная программа [Nova Prism 0.9.7 (np-cli)](https://github.com/confeden/Nova-Prism/releases/tag/v0.9.7) без изменений. [Лицензия GPL-3.0](https://github.com/confeden/Nova-Prism/blob/v0.9.7/LICENSE) · [Соответствующий исходный код Nova Prism](https://github.com/confeden/Nova-Prism/archive/refs/tags/v0.9.7.zip).\n\n[Изменения лаунчера](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/2b281d73a8ca64f9b3c93c25fa500fbcbcc1da78)\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.58/WarMind-Launcher-win64.zip",
+        "digest": "sha256:90f82645eedf6e4399e767643a130589fc58d74db204545c95e74fb8dd20c44d",
+        "id": 974504076,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 35440227,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.58/WoDLauncher.zip",
+        "digest": "sha256:032f9e9603f928170222d4d09391a4a79a633113d61d90fd9125ab1679026e08",
+        "id": 974504077,
+        "name": "WoDLauncher.zip",
+        "size": 7533699,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "warmind-0.0d2",
     "body": "https://drive.google.com/file/d/1tTavZoeUoPZgY-VTKp_knAXiifBLdAtz/view?usp=drivesdk\n\nWarMind-Full-ZIP: 510039318 sha256:67ae57c161562e3c3ef5ddde27586eaba583498fbfd20e76a1848b49e40bdb85",
     "draft": false,
