@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.59",
+    "body": "**WarMind Launcher 1.0.59**\n\nЛаунчер теперь поставляет RA3LuaBridge и EnhancerCorona от команды [Corona](https://github.com/RA3BattleNet/Enhanced). Они нужны для исправлений движка и новых функций Lua в совместимых сборках WarMind. Для одиночной игры устанавливать RA3BattleNet или мод Corona не требуется.\n\n- При запуске совместимой версии лаунчер автоматически подготавливает оба компонента, проверяет их контрольные суммы и восстанавливает повреждённые файлы.\n- Для прежних версий WarMind порядок запуска сохранён.\n- Сборке WarMind 0.0d4 потребуется лаунчер 1.0.59 или новее. Сам мод обновляется отдельно.\n\nДля обновления перезапустите лаунчер и примите предложение об установке. При первой установке распакуйте весь архив `WarMind-Launcher-win64.zip` и запустите `WarMind Launcher.exe`. Архив `WoDLauncher.zip` предназначен для обновления установленного лаунчера.\n\nВ комплект входит отдельная программа [Nova Prism 0.9.7](https://github.com/confeden/Nova-Prism/releases/tag/v0.9.7) без изменений. [Лицензия GPL-3.0](https://github.com/confeden/Nova-Prism/blob/v0.9.7/LICENSE) · [Исходный код Nova Prism](https://github.com/confeden/Nova-Prism/archive/refs/tags/v0.9.7.zip).\n\n[Исходный код лаунчера 1.0.59](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/8184cd470be6b3e97686a58489c8c418f69cbda2)\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.59/WarMind-Launcher-win64.zip",
+        "digest": "sha256:5e458266a01ed7860221cfe9750b3b0608414083d73a1d9150763e808d3896f1",
+        "id": 979672465,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 37661941,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.59/WoDLauncher.zip",
+        "digest": "sha256:49b2e059d99965e8d72a78c07add178a8625b04da57fb9c4ac4be244c8297868",
+        "id": 979672468,
+        "name": "WoDLauncher.zip",
+        "size": 9755280,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "warmind-0.0d3",
     "body": "https://drive.google.com/file/d/1tTavZoeUoPZgY-VTKp_knAXiifBLdAtz/view?usp=drivesdk\n\nWarMind-Full-ZIP: 522896008 sha256:c8c6035541b106f8a8fc306e6e67939513459bc2d0189a54e9ca2b975ee534b6",
     "draft": false,
