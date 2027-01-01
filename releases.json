@@ -1,5 +1,28 @@
 [
   {
+    "tag_name": "launcher-1.0.60",
+    "body": "- Лаунчер проверяет сертификаты GitHub и Google через Windows. Это помогает, когда каталог открывается в браузере, а в лаунчере возникает `SSLCertVerificationError`.\n- При ошибке скачивания, установки мода или обновления лаунчер сразу предлагает отправить отчёт. Отправка начинается только по кнопке «Отправить отчёт». Если связи нет, подтверждённый отчёт сохраняется в очереди. Отдельной кнопки в настройках нет.\n- В отчёт входят этап, коды ошибок и недавние сетевые сбои. Имена пользователей, пути и полные ссылки в отчёт о скачивании не попадают.\n- При проблемах с распаковкой видно, на каком этапе и с каким файлом произошла ошибка. Если установленные файлы пропали, лаунчер сохраняет прежние версии мода.\n\nДля обновления обычного лаунчера и WarMind Developer перезапустите программу и примите предложение об установке. Версия 1.0.60-rc.1 также обновляется до 1.0.60. Закрытый модуль Developer сохраняется.\n\nДля первой установки распакуйте весь архив `WarMind-Launcher-win64.zip` и запустите `WarMind Launcher.exe`. Если из-за ошибки сертификата автоматическое обновление недоступно, закройте обычный лаунчер и распакуйте полный архив в отдельную папку. Архив `WoDLauncher.zip` предназначен для встроенного обновления.\n\nВ комплект входят [truststore 0.10.5](https://github.com/sethmlarson/truststore) по лицензии MIT и отдельная программа [Nova Prism 0.9.7](https://github.com/confeden/Nova-Prism/releases/tag/v0.9.7) без изменений. [Лицензия GPL-3.0](https://github.com/confeden/Nova-Prism/blob/v0.9.7/LICENSE) · [Исходный код Nova Prism](https://github.com/confeden/Nova-Prism/archive/refs/tags/v0.9.7.zip).\n\n[Исходный код лаунчера 1.0.60](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/57fa9511d2faa23040cbd461122604a9e07fc416)\n",
+    "draft": false,
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.60/WarMind-Launcher-win64.zip",
+        "digest": "sha256:c74038da518380f74b3cdb15d9a39a699686bac3d259ce0cded7fa5d64b7aa7d",
+        "id": 985843742,
+        "name": "WarMind-Launcher-win64.zip",
+        "size": 37754069,
+        "state": "uploaded"
+      },
+      {
+        "browser_download_url": "https://github.com/begosik/WarMind-Releases/releases/download/launcher-1.0.60/WoDLauncher.zip",
+        "digest": "sha256:235cbf9b82af1d0285834db115758b7c0a84634cf619afb996ac793ca8fb84ba",
+        "id": 985843756,
+        "name": "WoDLauncher.zip",
+        "size": 9846594,
+        "state": "uploaded"
+      }
+    ]
+  },
+  {
     "tag_name": "launcher-1.0.59",
     "body": "**WarMind Launcher 1.0.59**\n\nЛаунчер теперь поставляет RA3LuaBridge и EnhancerCorona от команды [Corona](https://github.com/RA3BattleNet/Enhanced). Они нужны для исправлений движка и новых функций Lua в совместимых сборках WarMind. Для одиночной игры устанавливать RA3BattleNet или мод Corona не требуется.\n\n- При запуске совместимой версии лаунчер автоматически подготавливает оба компонента, проверяет их контрольные суммы и восстанавливает повреждённые файлы.\n- Для прежних версий WarMind порядок запуска сохранён.\n- Сборке WarMind 0.0d4 потребуется лаунчер 1.0.59 или новее. Сам мод обновляется отдельно.\n\nДля обновления перезапустите лаунчер и примите предложение об установке. При первой установке распакуйте весь архив `WarMind-Launcher-win64.zip` и запустите `WarMind Launcher.exe`. Архив `WoDLauncher.zip` предназначен для обновления установленного лаунчера.\n\nВ комплект входит отдельная программа [Nova Prism 0.9.7](https://github.com/confeden/Nova-Prism/releases/tag/v0.9.7) без изменений. [Лицензия GPL-3.0](https://github.com/confeden/Nova-Prism/blob/v0.9.7/LICENSE) · [Исходный код Nova Prism](https://github.com/confeden/Nova-Prism/archive/refs/tags/v0.9.7.zip).\n\n[Исходный код лаунчера 1.0.59](https://github.com/begosik/RA3-WOD-Division-Launcher/commit/8184cd470be6b3e97686a58489c8c418f69cbda2)\n",
     "draft": false,
